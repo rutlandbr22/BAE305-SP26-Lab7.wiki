@@ -203,14 +203,15 @@ void parseData() {      // split the data into its parts
 This was the modified Arduino code to allow the application to work via Bluetooth.
 
 <img width="329" height="580" alt="App 1" src="https://github.com/user-attachments/assets/64c7ec13-181f-4edb-a9ad-7d808ab30a06" />
+
 The first app developed.
 
 <img width="323" height="584" alt="App 2" src="https://github.com/user-attachments/assets/aeffe01c-43bc-429f-afe6-0a6143390f74" />
+
 The second app developed.
 
-## Results 
-
-
 ## Discussion
+
+After each application was developed, we went through a process of testing them. Due to a time, restraint only the first app was properly tested. For the first the process was the following. First, it was uploaded to the instructor's phone. Then the initial test was done by plugging the phone into the robot. After this the instructor went through all the buttons on the app. Small problems were first found like a lack of distinguished "slow" speed and the left and right controls being swapped. From this the code was altered until it was shown that each button could move the robot as expected.
 
 # Conclusion
