@@ -166,15 +166,19 @@ In this section, you will modify your app so that you can connect your Android c
 
 # Results
 
-## Modified Code
+## Modified Codes
+
+### App Code
+
+* > Block code (first app developed):
 
 <img width="1990" height="1177" alt="Screenshot 2026-03-05 153942" src="https://github.com/user-attachments/assets/cfc6fed6-b9dc-42de-b91c-65595c5b53bb" />
 
-This was the block code used for the first app developed.
+* > Block code (second app Bluetooth):
 
 <img width="860" height="508" alt="Lab 7 second code" src="https://github.com/user-attachments/assets/820ef3b7-15a5-432b-a6e9-04eae1cd31dc" />
 
-This was the block code used for the second app which allowed for Bluetooth.
+### Arduin Code:
 
 /* Lab Step 3 - Remote Control Robot (SparkFun Circuit 5B Modified)
 
@@ -326,19 +330,15 @@ This was the modified Arduino code to allow the application to work via Bluetoot
 
 <img width="329" height="580" alt="App 1" src="https://github.com/user-attachments/assets/64c7ec13-181f-4edb-a9ad-7d808ab30a06" />
 
-The first app developed.
+The first app was developed.
 
 <img width="323" height="584" alt="App 2" src="https://github.com/user-attachments/assets/aeffe01c-43bc-429f-afe6-0a6143390f74" />
 
-The second app developed.
+The second app was developed.
 
 ## Discussion
 
-After each application was developed, we went through a process of testing them. Due to a time, restraint only the first app was properly tested. For the first the process was the following. First, it was uploaded to the instructor's phone. Then the initial test was done by plugging the phone into the robot. After this the instructor went through all the buttons on the app. Small problems were first found like a lack of distinguished "slow" speed and the left and right controls being swapped. From this the code was altered until it was shown that each button could move the robot as expected.
-
-
-
-
+After each application was developed, we went through a process of testing it. At one time, only the first app was properly tested. First, the process was the following. First, it was uploaded to the instructor's phone. Then the initial test was done by plugging the phone into the robot. After this, the instructor went through all the buttons on the app. Small problems were first found, like a lack of a distinguished "slow" speed and the left and right controls being swapped. From this, the code was altered until it was shown that each button could move the robot as expected.
 
 # Conclusion
 
