@@ -47,24 +47,35 @@ The system consisted of 3 main components:
 ### Modified Code
 
 const int buttonPin = 2;
+
 const int relayPin = 4;
 
 int buttonState = 0;
 
 void setup() {
+
   pinMode(relayPin, OUTPUT);
+
   pinMode(buttonPin, INPUT);
+
   digitalWrite(relayPin, LOW);
+
 }
 
 void loop() {
+
   buttonState = digitalRead(buttonPin);
 
   if (buttonState == HIGH) {
+
     digitalWrite(relayPin, HIGH);
+
   } else {
+
     digitalWrite(relayPin, LOW);
+
   }
+
 }
 
 ### Testing Procedure
