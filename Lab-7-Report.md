@@ -174,7 +174,7 @@ In this section, you will modify your app so that you can connect your Android c
 
 <img width="1990" height="1177" alt="Screenshot 2026-03-05 153942" src="https://github.com/user-attachments/assets/cfc6fed6-b9dc-42de-b91c-65595c5b53bb" />
 
-* > Block code (second app Bluetooth):
+* > Block code (second app via Bluetooth):
 
 <img width="860" height="508" alt="Lab 7 second code" src="https://github.com/user-attachments/assets/820ef3b7-15a5-432b-a6e9-04eae1cd31dc" />
 
@@ -326,15 +326,17 @@ void parseData() {      // split the data into its parts
 
 }
 
-This was the modified Arduino code to allow the application to work via Bluetooth.
+### Modified Arduino code (via Bluetooth):
+
+* > The first app:
 
 <img width="329" height="580" alt="App 1" src="https://github.com/user-attachments/assets/64c7ec13-181f-4edb-a9ad-7d808ab30a06" />
 
-The first app was developed.
+* > The second app:
 
 <img width="323" height="584" alt="App 2" src="https://github.com/user-attachments/assets/aeffe01c-43bc-429f-afe6-0a6143390f74" />
 
-The second app was developed.
+
 
 ## Discussion
 
