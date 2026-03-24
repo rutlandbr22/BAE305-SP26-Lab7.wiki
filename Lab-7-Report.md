@@ -9,80 +9,77 @@ Welcome to the BAE305-SP26-Lab7 wiki!
 * Tom Beresnyak
 
 # Introduction
-The goal of this lab was to design and implement a system that uses a low-power input signal to control a higher-power output device. Specifically, the project focused on using a pushbutton and Arduino microcontroller to control a relay, which then acts as an electromagnetic switch to turn an LED on and off. This demonstrates how low-power control systems can safely operate higher-power circuits.
 
-During the lab, a pushbutton input was programmed using Arduino to detect user interaction. This input signal was then used to control a relay module, which switched the LED circuit on and off. The relay allowed the Arduino to act as an intermediary between a control signal and a load, simulating real-world switching applications.
+The purpose of this lab was to develop a mobile app capable of controlling the SparkFun robot car and to expand that control from wired serial communication to wireless Bluetooth communication. Using MIT App Inventor, the app was designed to send movement commands to the RedBoard so the robot could move forward, backward, left, and right at multiple speeds. The lab also introduced the use of an HC-05 Bluetooth module so the robot could be controlled wirelessly from a smartphone.
 
-The final system successfully demonstrated that a pushbutton input could control a relay, and in turn control the LED state. This confirmed that relay-based switching is an effective method for controlling higher-power devices using low-power microcontroller signals.
+During the lab, the robot from the previous exercise was assembled and tested to confirm that it responded correctly to serial commands. After that, an app was created in App Inventor with a user interface for motion control, a communication component, and the required programming blocks to transmit commands. The app was first tested through serial communication and then modified for Bluetooth communication by adding the Bluetooth client, updating the Arduino code, and pairing the phone with the HC-05 module. The final outcome was a working robot control system that could be operated from a phone through both wired and wireless communication methods.
 
 # Methods/Tests
 
-## System Overview
+The following procedures and documentation were used so the robot app project could be repeated, tested, and verified. The method included robot assembly verification, App Inventor development, Bluetooth hardware integration, code modification, and operational testing.
 
-The system consisted of 3 main components:
+## Equipment and Software
+* Computer running Arduino IDE and Google Chrome
+* Android smartphone with MIT AI2 Companion installed
+* SparkFun Inventor’s Kit
+* RedBoard
+* Ultrasonic sensor
+* Two motors
+* Motor driver
+* Battery pack
+* USB cable and phone adapter
+* HC-05 Bluetooth UART module
 
-* Pushbutton (input)
-* Arduino microcontroller (control logic)
-* Relay module (switching device)
-* LED (output/load)
+## Assembly / Initial Robot Testing
+* Assembled the robot by attaching the wheels to the motors and mounting the wheel-motor assembly to the chassis.
+* Positioned the battery pack on the bottom of the robot so it would not contact the floor when the binder clip was installed.
+* Connected the robot to the computer through the Arduino IDE Serial Monitor.
+* Verified that the robot responded correctly to serial commands for:
+* > forward
+* > backward
+* > left
+* > right
+* Observed the minimum speed required to move the complete assembled car.
 
-## Circuit Description:
+## App Development Procedure
+* Logged into MIT App Inventor 2 and created a new project with a descriptive team-based name.
+* In the Designer window, added:
+* > one button to initialize serial communication
+* > one label to display communication status or returned text
+* > control buttons for robot movement
+* Included controls so the robot could move:
+* > forward
+* > backward
+* > left
+* > right
+* > at a minimum of three different speeds
+* Added the following App Inventor components:
+* > Serial component from Connectivity
+* > Clock component from Sensors
+* In the Blocks window, added the communication blocks required to open serial communication and read incoming data.
+* Added button command blocks using text commands sent with the serial write function so each button transmitted a motion command to the RedBoard.
+* Built the app as an .apk file and installed it on the smartphone using the generated QR code.
+* Connected the phone to the RedBoard with the required adapter and cable, then tested app control of the robot.
 
-* Pushbutton connected to digital pin 2
-* Relay module connected to digital pin 4
-* LED connected through relay output
-* 10kΩ pull-down resistor used for button stability
-
-### Circuit Diagram:
-
-### Operation Procedure
-1. The Arduino reads the state of the pushbutton.
-2. When the button is pressed (HIGH signal), the Arduino sends a signal to the relay.
-3. The relay activates and closes the circuit.
-4. The LED turns ON.
-5. When the button is released, the relay opens and the LED turns OFF.
-
-### Provided Code 
-
-### Modified Code
-
-const int buttonPin = 2;
-
-const int relayPin = 4;
-
-int buttonState = 0;
-
-void setup() {
-
-  pinMode(relayPin, OUTPUT);
-
-  pinMode(buttonPin, INPUT);
-
-  digitalWrite(relayPin, LOW);
-
-}
-
-void loop() {
-
-  buttonState = digitalRead(buttonPin);
-
-  if (buttonState == HIGH) {
-
-    digitalWrite(relayPin, HIGH);
-
-  } else {
-
-    digitalWrite(relayPin, LOW);
-
-  }
-
-}
-
-### Testing Procedure
-* Pressed pushbutton multiple times to verify relay response
-* Observed LED switching behavior
-* Verified consistent ON/OFF operation
-* Checked for delay or inconsistent switching
+## Bluetooth Modification Procedure
+* Wired the HC-05 Bluetooth module on the breadboard using the lab wiring diagram as guidance.
+* Used pins 2 and 3 for Rx and Tx.
+* Included a 1 kΩ–2 kΩ voltage divider in the Bluetooth wiring.
+* Opened the existing Arduino robot sketch and modified it to receive Bluetooth data.
+* Added the required code:
+* > before the setup() function
+* > inside the setup() function
+* > inside the loop() function
+* > at the end of the sketch as additional functions
+* Adjusted the if (Serial.available() > 0) bracket structure so direction commands could still run correctly when serial communication was not active.
+* Saved a copy of the original App Inventor app for the Bluetooth version.
+* In the Designer window, added:
+* > BluetoothClient
+* > ListPicker
+* Replaced the serial communication button with the ListPicker so a paired Bluetooth device could be selected.
+* In the Blocks window, replaced serial write command blocks with BluetoothClient.SendText blocks.
+* Included the newline command so the Arduino code could detect the end of each command.
+* Tested the Bluetooth version of the app to verify wireless robot control.
 
 ## Procedures
 
