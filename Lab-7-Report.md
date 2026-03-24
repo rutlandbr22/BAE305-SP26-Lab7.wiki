@@ -191,6 +191,6 @@ Code screenshots
 
 # Conclusion
 
-This lab successfully demonstrated how a pushbutton-controlled relay system can be used to operate an LED, representing a higher-power load. The system showed that a low-power Arduino signal can safely control external devices through the use of a relay.
+In this lab, a mobile app was successfully developed to control the robot using both serial and Bluetooth communication. The project began with app-based serial control and then expanded into wireless control by adding the HC-05 Bluetooth module and updating both the app and Arduino code. This process showed how communication between hardware and software can be built and improved step by step.
 
-The most important takeaway from this lab is understanding how relays function as electromagnetic switches in engineering systems. This concept is widely used in automotive, industrial, and embedded systems. Overall, the project reinforced the importance of integrating hardware and software to create functional control systems.
+The lab provided useful experience in robot setup, app development, and system testing. It also reinforced the importance of clear programming logic and proper communication between the phone and the robot. By the end of the lab, the completed system was able to respond to commands from the app as expected, demonstrating a successful integration of the robot hardware and mobile control software.
